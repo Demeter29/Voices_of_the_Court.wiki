@@ -8,7 +8,7 @@ The mod supports Openrouter, Oobabooga' text-gen-webui, OpenAI or any other Open
 
 ### Openrouter
 
-You need to create an account on [openrouter.ai](https://openrouter.ai).
+You need to create an account on [openrouter.ai](https://openrouter.ai). You don't need to add a credit card if you are only using free models.
 
 * Create a new API key [here](https://openrouter.ai/settings/keys) and paste it into the app.
 
