@@ -14,6 +14,7 @@ You need to create an account on [openrouter.ai](https://openrouter.ai).
 
 * Find a model you like at [openrouter.ai/models](https://openrouter.ai/models) and also paste that into the app.
     * If you want free models, search at [openrouter.ai/models?max_price=0](https://openrouter.ai/models?max_price=0).
+    * The current recommended free model is nousresearch/hermes-3-llama-3.1-405b:free
 
 ### Oobabooga's webui
 
