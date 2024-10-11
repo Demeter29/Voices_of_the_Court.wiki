@@ -9,7 +9,7 @@ the mod has 2 parts you need to install.
 
 The mod files can installed through the Steam workshop
 
-[Link]
+[Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3346777360)
 
 ## Application
 
